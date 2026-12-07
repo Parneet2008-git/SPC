@@ -1,0 +1,22 @@
+Aim: To write a C program to demonstrate different tokens such as keywords, identifiers, constants, operators and special symbols.
+
+Code:
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10, b = 20;
+    int sum;
+
+    sum = a + b;
+
+    printf("Sum = %d", sum);
+
+    return 0;
+}
+
+
+
+Output:
+Sum = 30
