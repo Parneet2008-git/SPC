@@ -20,3 +20,10 @@ int main()
 
 Output:
 Area = 15
+
+    Correct statement:
+area = length * breadth;
+
+
+Correct output:
+Area = 50
