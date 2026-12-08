@@ -1,22 +1,12 @@
-Aim: To calculate the area of a circle using its radius.
-
-Code:
-
-#include <stdio.h>
-
-int main()
-{
-    float radius, area;
-
-    printf("Enter radius: ");
-    scanf("%f", &radius);
-
-    area = 3.14 * radius * radius;
-
-    printf("Area of circle = %.2f", area);
-
-    return 0;
-}
-
-
+Example: Find the largest of two numbers
+Problem:
+Write a program to find the largest of two numbers.
+Input: Two numbers, A and B
+Output: The larger number
+Example:
+Input:
+A = 25
+B = 18
+Output:
+25 is the largest number
 
