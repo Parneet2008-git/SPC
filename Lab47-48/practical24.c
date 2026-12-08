@@ -1,45 +1,70 @@
-// Program to find and display all duplicate elements in an integer array.
+// Program to multiply two matrices using two-dimensional arrays.
 
 
-C Program:
+C Program
 
 #include <stdio.h>
 
 int main()
 {
-    int a[100], n, i, j, found = 0;
+    int a[10][10], b[10][10], result[10][10];
+    int r1, c1, r2, c2, i, j, k;
 
-    printf("Enter the size of array: ");
-    scanf("%d", &n);
+    printf("Enter rows and columns of first matrix: ");
+    scanf("%d %d", &r1, &c1);
 
-    printf("Enter array elements:\n");
+    printf("Enter rows and columns of second matrix: ");
+    scanf("%d %d", &r2, &c2);
 
-    for(i = 0; i < n; i++)
+    if(c1 != r2)
     {
-        scanf("%d", &a[i]);
+        printf("Matrix multiplication is not possible.");
+        return 0;
     }
 
-    printf("Duplicate elements are: ");
-
-    for(i = 0; i < n; i++)
+    printf("Enter elements of first matrix:\n");
+ for(i = 0; i < r1; i++)
     {
-        for(j = i + 1; j < n; j++)
+        for(j = 0; j < c1; j++)
         {
-            if(a[i] == a[j])
+            scanf("%d", &a[i][j]);
+        }
+    }
+
+    printf("Enter elements of second matrix:\n");
+
+    for(i = 0; i < r2; i++)
+    {
+        for(j = 0; j < c2; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+
+    // Initialize result matrix
+    for(i = 0; i < r1; i++)
+    {
+        for(j = 0; j < c2; j++)
+        {
+            result[i][j] = 0;
+
+            for(k = 0; k < c1; k++)
             {
-                printf("%d ", a[i]);
-                found = 1;
-                break;
+                result[i][j] += a[i][k] * b[k][j];
             }
         }
     }
-  if(found == 0)
+
+    printf("\nMultiplication of two matrices:\n");
+
+    for(i = 0; i < r1; i++)
     {
-        printf("No duplicates found");
+        for(j = 0; j < c2; j++)
+        {
+            printf("%d\t", result[i][j]);
+        }
+        printf("\n");
     }
 
     return 0;
 }
-        
-
-   
