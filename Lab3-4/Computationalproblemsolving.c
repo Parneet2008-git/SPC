@@ -1,25 +1,47 @@
-Aim: To write a C program to find the largest among three numbers using conditional statements.
-
-Code:
-
-#include <stdio.h>
-
-int main()
-{
-    int a, b, c;
-
+Example: Find the Largest of Three Numbers
+Suppose:
+A = 25
+B = 42
+C = 18
+Step 1: Define the Problem
+Find the largest among three numbers.
+Step 2: Identify Input
+A, B, C
+Step 3: Identify Output
+Largest number
+Step 4: Develop Logic
+If A > B and A > C
+    A is largest
+Else if B > A and B > C
+    B is largest
+Else
+    C is largest
+Step 5: Pseudocode
+BEGIN
+ 
+READ A, B, C
+ 
+IF A > B AND A > C THEN
+    PRINT A
+ELSE IF B > A AND B > C THEN
+    PRINT B
+ELSE
+    PRINT C
+END IF
+ 
+END
+Step 6: C Implementation
+#include
+int main() {
+    int a, b, c, largest;
     printf("Enter three numbers: ");
     scanf("%d %d %d", &a, &b, &c);
-
-    if(a > b && a > c)
-    {
-        printf("Largest = %d", a);
-    }
-    else if(b > c)
-    {
-        printf("Largest = %d", b);
-    }
+    if (a > b && a > c)
+        largest = a;
+    else if (b > a && b > c)
+        largest = b;
     else
-    {
-        printf("Largest = %d", c);
-    }
+        largest = c;
+    printf("Largest = %d", largest);
+    return 0;
+}
