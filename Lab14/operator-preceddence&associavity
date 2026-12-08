@@ -1,0 +1,33 @@
+Aim: To demonstrate operator precedence and associativity in C programming.
+
+
+Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b, c;
+
+    a = 10 + 5 * 2;
+    b = 20 / 5 * 2;
+    c = 10 - 4 - 2;
+
+    printf("Result 1 = %d\n", a);
+    printf("Result 2 = %d\n", b);
+    printf("Result 3 = %d\n", c);
+
+    return 0;
+}
+
+Output:
+Result 1 = 20
+Result 2 = 8
+Result 3 = 4
+
+
+Explanation:
+1. 10 + 5 * 2 → Multiplication first → 20.
+2. 20 / 5 * 2 → Same precedence, left to right → 8.
+3. 10 - 4 - 2 → Same precedence, left to right → 4.
+Conclusion: The program demonstrates how operator precedence and associativity determine the order of evaluation.
