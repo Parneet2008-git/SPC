@@ -1,50 +1,47 @@
-// Program to store and display multiple students' details using structure and array.
+// Program to add two distances in feet and inches using structures.
 
 
 C Program
 
 #include <stdio.h>
 
-struct student
+struct distance
 {
-    int rollno;
-    char name[50];
-    float marks;
+    int feet;
+    int inch;
 };
 
 int main()
 {
-    struct student s[100];
-    int n, i;
+    struct distance d1, d2, sum;
 
-    printf("Enter number of students: ");
-    scanf("%d", &n);
+    printf("Enter first distance:\n");
+    printf("Enter feet: ");
+    scanf("%d", &d1.feet);
 
-    // Input student details
-    for(i = 0; i < n; i++)
+    printf("Enter inches: ");
+    scanf("%d", &d1.inch);
+
+    printf("\nEnter second distance:\n");
+    printf("Enter feet: ");
+    scanf("%d", &d2.feet);
+
+    printf("Enter inches: ");
+    scanf("%d", &d2.inch);
+
+    // Adding distances
+    sum.feet = d1.feet + d2.feet;
+    sum.inch = d1.inch + d2.inch;
+
+    // Converting inches into feet
+    if(sum.inch >= 12)
     {
-        printf("\nEnter details of student %d:\n", i + 1);
-
-        printf("Enter Roll Number: ");
-        scanf("%d", &s[i].rollno);
-
-        printf("Enter Name: ");
-        scanf(" %[^\n]", s[i].name);
-
-        printf("Enter Marks: ");
-        scanf("%f", &s[i].marks);
+        sum.feet = sum.feet + sum.inch / 12;
+        sum.inch = sum.inch % 12;
     }
 
-    // Display student details
-    printf("\n------ Student Details ------\n");
-
-    for(i = 0; i < n; i++)
-    {
-        printf("\nStudent %d\n", i + 1);
-        printf("Roll Number: %d\n", s[i].rollno);
-        printf("Name: %s\n", s[i].name);
-        printf("Marks: %.2f\n", s[i].marks);
-    }
+    printf("\nTotal Distance = %d feet %d inches",
+           sum.feet, sum.inch);
 
     return 0;
 }
