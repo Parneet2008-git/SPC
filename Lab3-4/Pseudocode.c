@@ -1,19 +1,10 @@
-Aim: To write a C program to find the sum of two numbers using simple steps.
-
-Code:
-
-#include <stdio.h>
-
-int main()
-{
-    int a, b, sum;
-
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
-
-    sum = a + b;
-
-    printf("Sum = %d", sum);
-
-    return 0;
-}
+Pseudocode is a simple, informal way of writing program logic using English-like statements.
+It is not a programming language.
+Example: Add Two Numbers
+BEGIN
+    READ A
+    READ B
+    SUM ← A + B
+    PRINT SUM
+END
+Pseudocode allows programmers to focus on logic rather than programming-language syntax.
