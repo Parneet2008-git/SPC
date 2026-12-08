@@ -1,27 +1,17 @@
-Aim: To compare two numbers and display the larger number.
-
-Code:
-
-#include <stdio.h>
-
-int main()
-{
-    int a, b;
-
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
-
-    if(a > b)
-    {
-        printf("%d is largest", a);
-    }
-    else
-    {
-        printf("%d is largest", b);
-    }
-
-    return 0;
-}
-
+Example: Calculate Simple Interest
+Formula:
+Simple Interest = (P × R × T) / 100
+Where:
+P = Principal amount
+R = Rate of interest
+T = Time
+Analysis
+Input:
+P, R, T
+Processing:
+SI = (P × R × T) / 100
+Output:
+Simple Interest
+This analysis makes the actual programming task much easier.
 
 
