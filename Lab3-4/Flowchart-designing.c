@@ -1,24 +1,23 @@
-Aim: To write a C program to check whether a given number is even or odd.
-
-Code:
-
-#include <stdio.h>
-
-int main()
-{
-    int n;
-
-    printf("Enter a number: ");
-    scanf("%d", &n);
-
-    if(n % 2 == 0)
-    {
-        printf("Even number");
-    }
-    else
-    {
-        printf("Odd number");
-    }
-
-    return 0;
-}
+While designing a flowchart, follow a logical sequence.
+Steps
+Understand the problem.
+Identify input and output.
+Identify calculations.
+Identify decisions.
+Arrange the steps in logical order.
+Connect the symbols using arrows.
+Check the flowchart for errors.
+Convert the flowchart into code.
+Example: Check Even or Odd
+Logic:
+Input N
+   ↓
+N % 2 == 0?
+   ↓
+Yes → Even
+No  → Odd
+The % operator calculates the remainder.
+For example:
+10 % 2 = 0
+Therefore, 10 is even.
+9. Pseudocode
