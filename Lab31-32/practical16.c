@@ -2,24 +2,36 @@
 
 int main()
 {
-    int n;
+    int i, j, space;
 
-    printf("Enter a number: ");
-    scanf("%d", &n);
+    // Pattern a: Right-angled triangle
+    printf("Pattern a:\n");
 
-    switch ((n > 0) ? 1 : (n < 0) ? -1 : 0)
+    for (i = 1; i <= 6; i++)
     {
-        case 1:
-            printf("Positive number");
-            break;
+        for (j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+        printf("\n");
+    }
 
-        case -1:
-            printf("Negative number");
-            break;
+    // Pattern b: Pyramid
+    printf("\nPattern b:\n");
 
-        case 0:
-            printf("Zero");
-            break;
+    for (i = 1; i <= 6; i++)
+    {
+        for (space = 1; space <= 6 - i; space++)
+        {
+            printf(" ");
+        }
+
+        for (j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+
+        printf("\n");
     }
 
     return 0;
