@@ -1,57 +1,49 @@
-// Program to find the transpose of a matrix using a two-dimensional array.
+// Program to store and display multiple students' details using structure and array.
 
 
 C Program
 
 #include <stdio.h>
 
+struct student
+{
+    int rollno;
+    char name[50];
+    float marks;
+};
+
 int main()
 {
-    int a[10][10], transpose[10][10];
-    int r, c, i, j;
+    struct student s[100];
+    int n, i;
 
-    printf("Enter number of rows and columns: ");
-    scanf("%d %d", &r, &c);
+    printf("Enter number of students: ");
+    scanf("%d", &n);
 
-    printf("Enter matrix elements:\n");
-
-    for(i = 0; i < r; i++)
+    // Input student details
+    for(i = 0; i < n; i++)
     {
-        for(j = 0; j < c; j++)
-        {
-            scanf("%d", &a[i][j]);
-        }
+        printf("\nEnter details of student %d:\n", i + 1);
+
+        printf("Enter Roll Number: ");
+        scanf("%d", &s[i].rollno);
+
+        printf("Enter Name: ");
+        scanf(" %[^\n]", s[i].name);
+
+        printf("Enter Marks: ");
+        scanf("%f", &s[i].marks);
     }
 
-    // Finding transpose of matrix
-    for(i = 0; i < r; i++)
+    // Display student details
+    printf("\n------ Student Details ------\n");
+
+    for(i = 0; i < n; i++)
     {
-        for(j = 0; j < c; j++)
-        {
-            transpose[j][i] = a[i][j];
-        }
-    }
-
-    printf("\nOriginal Matrix:\n");
-
-    for(i = 0; i < r; i++)
-    {
-        for(j = 0; j < c; j++)
-        {
-            printf("%d\t", a[i][j]);
-        }
-        printf("\n");
-    }
-
-    printf("\nTranspose of Matrix:\n");
-
-    for(i = 0; i < c; i++)
-    {
-        for(j = 0; j < r; j++)
-        {
-            printf("%d\t", transpose[i][j]);
-        }
-        printf("\n");
+        printf("\nStudent %d\n", i + 1);
+        printf("Roll Number: %d\n", s[i].rollno);
+        printf("Name: %s\n", s[i].name);
+        printf("Marks: %.2f\n", s[i].marks);
     }
 
     return 0;
